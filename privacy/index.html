@@ -37,7 +37,7 @@
 
 <h1>Cassi — Privacy Policy</h1>
 <p class="tagline">What goes in, must come out.</p>
-<p class="updated">Last updated: 30 June 2026</p>
+<p class="updated">Last updated: 6 August 2026</p>
 
 <div class="highlight">
   <strong>The short version:</strong> Cassi does not sell your data. We do not share your personal information — your name, your child's name, your location, or anything that could identify you — with anyone. When Cassi generates insights using AI, only anonymised pattern summaries are processed, never your identifying details.
@@ -65,34 +65,33 @@
 </ul>
 
 <h2>4. How AI is used, and what stays private</h2>
-<p>Cassi uses a local pattern-detection engine that runs on your device, analysing your own logged data to identify potential correlations. Only when a genuine pattern is detected does a summary get sent to a third-party AI provider (Anthropic) to write a natural-language description of that pattern.</p>
+<p>When you use "Cassi's deeper look" or purchase a one-off AI Insight, your logged diary entries are sent to Anthropic, the AI provider behind Cassi's insight feature, to generate a written observation for you.</p>
 <p>What is sent to the AI provider:</p>
 <ul>
-  <li>Your first name and your child's first name, used only to personalise the wording of the response</li>
-  <li>Your child's approximate age in months and feeding type</li>
-  <li>Anonymised pattern statistics — for example, how many times a food appeared before a behaviour, and the approximate time gap between them</li>
+  <li>Your first name and your child's first name and approximate age, used to personalise the response</li>
+  <li>Your logged meals, feeds, nappy entries, sleep, moments, and mood — including any notes you've written</li>
+  <li>Your child's feeding type and, if applicable, formula brand and ingredients</li>
 </ul>
 <p>What is never sent to the AI provider:</p>
 <ul>
+  <li>Any health conditions, allergies, or medications you've entered for yourself or your child</li>
   <li>Your exact date of birth or your child's exact date of birth</li>
   <li>Your email address, location, or any device identifiers</li>
-  <li>Exact timestamps or calendar dates — only relative time references (e.g. "a few hours later")</li>
 </ul>
+<p>AI-generated insights are observations about patterns in your own logged data. They are never a diagnosis and never a medical recommendation — always check with your doctor or midwife before making any changes based on an insight.</p>
 
 <h2>5. Data storage and security</h2>
 <p>Your data is stored securely using Supabase, a cloud database provider, with industry-standard encryption in transit and at rest. Access to your data is restricted to your own account through row-level security — no other user can access your data, and Cassi's developer does not routinely access individual user data.</p>
 
 <h2>6. Data sharing</h2>
 <p>We do not sell your personal data. We do not share your personal data with advertisers or third parties for marketing purposes. We do not display third-party advertising in Cassi.</p>
-<p>We may use aggregated, fully anonymised data — stripped of any information that could identify you — for research purposes, such as understanding general patterns between maternal diet and infant wellbeing. This anonymised data cannot be traced back to you or your child, and you can opt out of contributing to this anonymised research dataset at any time within the app's settings.</p>
 
 <h2>7. Your rights</h2>
 <p>You can:</p>
 <ul>
   <li>Access, edit, or delete your personal information at any time within the app</li>
   <li>Export your data as a PDF at any time</li>
-  <li>Delete your account and all associated data by contacting <a href="mailto:devsentinel1@gmail.com">devsentinel1@gmail.com</a></li>
-  <li>Opt out of anonymised research data contribution at any time</li>
+  <li>Delete your account and all associated data at any time, directly within the app, under Profile → Account. This is immediate and cannot be undone.</li>
 </ul>
 
 <h2>8. Children's privacy</h2>
@@ -102,8 +101,9 @@
 <p>Cassi uses the following third-party services to operate:</p>
 <ul>
   <li><strong>Supabase</strong> — secure data storage</li>
-  <li><strong>Anthropic</strong> — AI-generated insight text, using anonymised pattern data as described in section 4</li>
+  <li><strong>Anthropic</strong> — AI-generated insight text, using your logged diary data as described in section 4</li>
   <li><strong>RevenueCat</strong> — subscription management</li>
+  <li><strong>Sentry</strong> — crash and error monitoring, to help us detect and fix problems in the app. Sentry may receive limited technical information (such as an error message or device type) but never your diary content or personal details</li>
 </ul>
 <p>Each of these providers has its own privacy practices governing the limited data they process on Cassi's behalf.</p>
 
